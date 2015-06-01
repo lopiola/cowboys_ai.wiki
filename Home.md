@@ -19,7 +19,7 @@ Unik dwa razy z rzędu skutkuje przegraną.
 
 ### Testowanie:  
 
-Rozgrywamy N gier po max M ruchów. Na koniec każdej gry przyznajemy 1 punkt, rozdzielając go między tych zawodników, którzy nie przegrali. Całoś wygrywa zawodnik, który po N grach ma najwięcej punktów.  
+Rozgrywamy N gier po max M ruchów. Na koniec każdej gry przyznajemy 1 punkt, rozdzielając go między tych zawodników, którzy nie przegrali. Jako miarę jakości gracza uznajemy jaki procent z maksymalnej puli punktów uzyskał po rozegraniu N gier.  
 
 ### Technologia:  
 
@@ -28,7 +28,7 @@ pyBrain - biblioteka do uczenia maszynowego
 
 ### Uczenie maszynowe:  
 
-uczenie ze wzmocnieniem - agent aktywnie rozgrywa rozgrywki i się uczy
+**Uczenie ze wzmocnieniem** - agent aktywnie rozgrywa rozgrywki i się uczy, następnie rozgrywa odpowiednią ilość gier testowych w celu oceny jego jakości.
 uczenie ze zbiorem treningowym - zbiór treningowy stworzony na podstawie rozgrywek randomowych graczy i stworzonej przez nas funkcji oceny ruchów. Ocena dotyczy całego stanu gry - wszystkich informacji na temat zawodników, ich stanu magazynków itd. Przykładowe ocena - strzał z pustym magazynkiem: -5, strzał do zawodnika, który nie może się bronić +3.  
 
 Czy zrealizować uczenie się strategii przeciwnika czy zasad panujących w świecie. I.e czy agent wie od razu że nie moze dwa razy unikać, czy musi się tego nauczyć.
