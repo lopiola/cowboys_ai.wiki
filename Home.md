@@ -28,10 +28,10 @@ pyBrain - biblioteka do uczenia maszynowego
 
 ### Uczenie maszynowe:  
 
-**Uczenie ze wzmocnieniem**  -> * [Reinforcement learning](Reinforcement-learning)
+**Uczenie ze wzmocnieniem**  -> [Reinforcement learning](Reinforcement-learning)  
 Agent aktywnie rozgrywa rozgrywki i się uczy, dostając nagrodę po każdym ruchu. Następnie rozgrywa odpowiednią ilość gier testowych w celu oceny jego jakości.  
 
-**Uczenie ze zbiorem treningowym**  -> [Supervised learning](Supervised-learning)
+**Uczenie ze zbiorem treningowym**  -> [Supervised learning](Supervised-learning)  
 Zbiór treningowy stworzony na podstawie rozgrywek randomowych graczy i stworzonej przez nas funkcji oceny ruchów. Ocena dotyczy całego stanu gry - wszystkich informacji na temat zawodników, ich stanu magazynków itd. Przykładowe ocena - strzał z pustym magazynkiem: -5, strzał do zawodnika, który nie może się bronić +3.  
 
 Przyjęto podejście, w którym system uczący nie posiada żadnej wiedzy na temat zasad gry i próbuje je wywnioskować ze zbioru uczącego lub nagród w uczeniu ze wzmocnieniem. Kolejnym stopniem wytrenownaia jest osiągnięcie wiedzy, która pozwala wygrywać rozgrywki.
