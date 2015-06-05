@@ -1,1 +1,43 @@
-Strona o uczeniu ze wzmocnieniem
+# Uczenie ze wzmocnieniem
+
+Niniejsza strona zawiera podsumowanie wyników uczenia agenta grać w grę "kowboje" przy użyciu uczenia ze wzmocnieniem.
+
+### Środowisko:
+
+Zidentyfikowano 9 **parametrów opisujących środowisko**, z których każdy mógł przyjmować **wartość true/false**:
+
+1. Czy przeciwnik1 żyje
+2. Czy przeciwnik2 żyje
+3. Czy agent ma naboje
+4. Czy przeciwnik1 ma naboje
+5. Czy przeciwnik2 ma naboje
+6. Czy agent może się bronić
+7. Czy przeciwnik1 może się bronić
+8. Czy przeciwnik2 może się bronić
+9. Czy agent ma pełny magazynek
+
+Zakodowano je binarnie na 9 bitach, uzyskując **512 możliwych stanów środowiska**.
+
+Agent miał do dyspozycji **5 różnych akcji**:
+
+1. SHOOT0 (w siebie)
+2. SHOOT1 (w przeciwnik1)
+3. SHOOT2 (w przeciwnik2)
+4. LOAD
+5. DODGE
+
+Jak widać, zastosowano podejście, które miało na celu po pierwsze nauczenie agenta zasad gry na błędach a w drugiej kolejności nauceznie go grania aby wygrywać.
+
+# Proces uczenia
+
+Agent uczony był poprzez rozgrywanie kolejnych gier z wybranymi botami, które potrafią grać w kowboje. Po każdym zagraniu otrzymywał nagrodę, która mogła mieć następujące wartości:
+
+`REWARD_KILL = 5
+REWARD_LOAD = 3
+REWARD_DODGE_SUCCESSFUL = 2
+REWARD_NEGATE_SHOTS = 1
+REWARD_DODGE_UNSUCCESSFUL = 0
+REWARD_SHOOT_DODGER = 0
+REWARD_SHOOT_A_CORPSE = -1
+REWARD_DIE = -3
+REWARD_SUICIDE = -3`
