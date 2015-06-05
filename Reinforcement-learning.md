@@ -1,6 +1,6 @@
 # Uczenie ze wzmocnieniem
 
-Niniejsza strona zawiera podsumowanie wyników uczenia agenta grać w grę "kowboje" przy użyciu uczenia ze wzmocnieniem.
+Niniejsza strona zawiera podsumowanie wyników uczenia agenta grania w grę "kowboje" przy użyciu uczenia ze wzmocnieniem.
 
 ### Środowisko:
 
