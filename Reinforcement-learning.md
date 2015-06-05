@@ -20,24 +20,32 @@ Zakodowano je binarnie na 9 bitach, uzyskując **512 możliwych stanów środowi
 
 Agent miał do dyspozycji **5 różnych akcji**:
 
-1. SHOOT0 (w siebie)
-2. SHOOT1 (w przeciwnik1)
-3. SHOOT2 (w przeciwnik2)
-4. LOAD
-5. DODGE
+1. **SHOOT0** (w siebie)
+2. **SHOOT1** (w przeciwnik1)
+3. **SHOOT2** (w przeciwnik2)
+4. **LOAD**
+5. **DODGE**
 
 Jak widać, zastosowano podejście, które miało na celu po pierwsze nauczenie agenta zasad gry na błędach a w drugiej kolejności nauceznie go grania aby wygrywać.
 
 # Proces uczenia
 
-Agent uczony był poprzez rozgrywanie kolejnych gier z wybranymi botami, które potrafią grać w kowboje. Po każdym zagraniu otrzymywał nagrodę, która mogła mieć następujące wartości:
+Agent uczony był poprzez rozgrywanie **określonej ilości gier z wybranymi botami**, które potrafią grać w kowboje. **Po każdym zagraniu otrzymywał nagrodę**, która mogła mieć następujące wartości:
 
 `REWARD_KILL = 5`  
-REWARD_LOAD = 3`  
-REWARD_DODGE_SUCCESSFUL = 2`  
-REWARD_NEGATE_SHOTS = 1`  
-REWARD_DODGE_UNSUCCESSFUL = 0`  
-REWARD_SHOOT_DODGER = 0`  
-REWARD_SHOOT_A_CORPSE = -1`  
-REWARD_DIE = -3`  
-REWARD_SUICIDE = -3`
+`REWARD_LOAD = 3`  
+`REWARD_DODGE_SUCCESSFUL = 2`  
+`REWARD_NEGATE_SHOTS = 1`  
+`REWARD_DODGE_UNSUCCESSFUL = 0`  
+`REWARD_SHOOT_DODGER = 0`  
+`REWARD_SHOOT_A_CORPSE = -1`  
+`REWARD_DIE = -3` (sumowana z nagrodą za konkretny ruch)  
+`REWARD_SUICIDE = -3`
+
+Przy każdej konfiguracji przeciwników, uruchamiane były **wielokrotne testy** w celu sprawdzenia całej przestrzeni **parametrów alfa, gamma i epsilon** i wyłonienia **optymalnej ich kombinacji**.
+
+# Proces testowania
+
+Nauczony agent następnie rozgrywał **określoną ilość gier z wybranymi botami**, w których **liczone były punkty**. Wynik ostateczny agenta to **procent maksymalnej liczby punktów** które mógł teoretycznie zdobyć wygrywając wszystkie gry.
+
+# Wyniki testów
