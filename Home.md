@@ -17,7 +17,7 @@ Strzał z pustym magazynkiem skutkuje przegraną.
 Próba ładowania przy pełnym magazynku skutkuje przegraną.  
 Unik dwa razy z rzędu skutkuje przegraną.  
 
-### Testowanie:  
+### Punktacja:  
 
 Rozgrywamy N gier po max M ruchów. Na koniec każdej gry przyznajemy 1 punkt, rozdzielając go między tych zawodników, którzy nie przegrali. Jako miarę jakości gracza uznajemy jaki procent z maksymalnej puli punktów uzyskał po rozegraniu N gier.  
 
@@ -28,8 +28,9 @@ pyBrain - biblioteka do uczenia maszynowego
 
 ### Uczenie maszynowe:  
 
-**Uczenie ze wzmocnieniem** - agent aktywnie rozgrywa rozgrywki i się uczy, następnie rozgrywa odpowiednią ilość gier testowych w celu oceny jego jakości.
-uczenie ze zbiorem treningowym - zbiór treningowy stworzony na podstawie rozgrywek randomowych graczy i stworzonej przez nas funkcji oceny ruchów. Ocena dotyczy całego stanu gry - wszystkich informacji na temat zawodników, ich stanu magazynków itd. Przykładowe ocena - strzał z pustym magazynkiem: -5, strzał do zawodnika, który nie może się bronić +3.  
+**Uczenie ze wzmocnieniem** - agent aktywnie rozgrywa rozgrywki i się uczy, dostając nagrodę po każdym ruchu. Następnie rozgrywa odpowiednią ilość gier testowych w celu oceny jego jakości.  
 
-Czy zrealizować uczenie się strategii przeciwnika czy zasad panujących w świecie. I.e czy agent wie od razu że nie moze dwa razy unikać, czy musi się tego nauczyć.
+**Uczenie ze zbiorem treningowym** - zbiór treningowy stworzony na podstawie rozgrywek randomowych graczy i stworzonej przez nas funkcji oceny ruchów. Ocena dotyczy całego stanu gry - wszystkich informacji na temat zawodników, ich stanu magazynków itd. Przykładowe ocena - strzał z pustym magazynkiem: -5, strzał do zawodnika, który nie może się bronić +3.  
+
+Przyjęto podejście, w którym system uczący nie posiada żadnej wiedzy na temat zasad gry i próbuje je wywnioskować ze zbioru uczącego lub nagród w uczeniu ze wzmocnieniem. Kolejnym stopniem wytrenownaia jest osiągnięcie wiedzy, która pozwala wygrywać rozgrywki.
 
