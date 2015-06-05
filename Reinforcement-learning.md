@@ -26,7 +26,7 @@ Agent miał do dyspozycji **5 różnych akcji**:
 4. **LOAD**
 5. **DODGE**
 
-Jak widać, zastosowano podejście, które miało na celu po pierwsze nauczenie agenta zasad gry na błędach a w drugiej kolejności nauceznie go grania aby wygrywać.
+Jak widać, zastosowano podejście, które miało na celu po pierwsze nauczenie agenta zasad gry na błędach a w drugiej kolejności nauczenie go grania tak, aby wygrywać.
 
 # Proces uczenia
 
