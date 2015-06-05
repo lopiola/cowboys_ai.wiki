@@ -32,12 +32,12 @@ Jak widać, zastosowano podejście, które miało na celu po pierwsze nauczenie 
 
 Agent uczony był poprzez rozgrywanie kolejnych gier z wybranymi botami, które potrafią grać w kowboje. Po każdym zagraniu otrzymywał nagrodę, która mogła mieć następujące wartości:
 
-`REWARD_KILL = 5
-REWARD_LOAD = 3
-REWARD_DODGE_SUCCESSFUL = 2
-REWARD_NEGATE_SHOTS = 1
-REWARD_DODGE_UNSUCCESSFUL = 0
-REWARD_SHOOT_DODGER = 0
-REWARD_SHOOT_A_CORPSE = -1
-REWARD_DIE = -3
+`REWARD_KILL = 5`  
+REWARD_LOAD = 3`  
+REWARD_DODGE_SUCCESSFUL = 2`  
+REWARD_NEGATE_SHOTS = 1`  
+REWARD_DODGE_UNSUCCESSFUL = 0`  
+REWARD_SHOOT_DODGER = 0`  
+REWARD_SHOOT_A_CORPSE = -1`  
+REWARD_DIE = -3`  
 REWARD_SUICIDE = -3`
