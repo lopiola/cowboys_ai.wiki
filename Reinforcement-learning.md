@@ -49,3 +49,55 @@ Przy każdej konfiguracji przeciwników, uruchamiane były **wielokrotne testy**
 Nauczony agent następnie rozgrywał **określoną ilość gier z wybranymi botami**, w których **liczone były punkty**. Wynik ostateczny agenta to **procent maksymalnej liczby punktów** które mógł teoretycznie zdobyć wygrywając wszystkie gry.
 
 # Wyniki testów
+
+### Test 1
+
+```
+learn: thinking_bot  
+test: thinking_bot  
+test_rounds: 500  
+alpha: 0.7  
+gamma: 0.85  
+epsilon: 0.025  
+```
+
+![](https://github.com/lopiola/cowboys_ai/blob/master/src/wiki/reinf_learning/thinking_thinking.png)
+
+### Test 2
+
+```
+learn: thinking_bot  
+test: random_bot  
+test_rounds: 500  
+alpha: 0.3  
+gamma: 0.6  
+epsilon: 0.06  
+```
+
+![](https://github.com/lopiola/cowboys_ai/blob/master/src/wiki/reinf_learning/thinking_rnd.png)
+
+### Test 3
+
+```
+learn: good_random_bot  
+test: random_bot  
+test_rounds: 500  
+alpha: 0.96  
+gamma: 0.66  
+epsilon: 0.06  
+```
+
+![](https://github.com/lopiola/cowboys_ai/blob/master/src/wiki/reinf_learning/good_rnd_rnd.png)
+
+### Test 4
+
+```
+learn: best_avg_bot  
+test: best_avg_bot  
+test_rounds: 500  
+alpha: 0.92  
+gamma: 0.86  
+epsilon: 0.09  
+```
+
+![](https://github.com/lopiola/cowboys_ai/blob/master/src/wiki/reinf_learning/best_avg_best_avg.png)
