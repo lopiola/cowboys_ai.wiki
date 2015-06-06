@@ -30,15 +30,15 @@ W związku z tym, że agent jest zawsze graczem 0, uczy się on także tylko na 
 ### Mapowanie wartości
 
 Dla użytku sieci neuronowej wartości na jej wejściu muszą być typu float. Wartości nieliczbowe zostały więc zmapowane następującą funkcją:
-    wartość | mapowanie
-    --------|----------
-    'True'  | 0.,
-    'False' | 1.,
-    'DODGE' | 0.,
-    'LOAD'  | 1.,
-    'SHOOT0'| 2.,
-    'SHOOT1'| 3.,
-    'SHOOT2'| 4.
 
+wartość | mapowanie
+--------|----------
+True    | 0.,
+False   | 1.,
+DODGE   | 0.,
+LOAD    | 1.,
+SHOOT0  | 2.,
+SHOOT1  | 3.,
+SHOOT2  | 4.
 
 ### Funkcja nagrody
