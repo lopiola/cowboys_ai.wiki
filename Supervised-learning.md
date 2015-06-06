@@ -86,3 +86,24 @@ Plik z wygenerowanymi danymi treningowymi zawiera pewną (zależną od liczby pr
 
 ## Uczenie sieci
 
+Jako że proces uczenia sieci jest długotrwały, przetestowana została ograniczona liczba konfiguracji sieci.
+
+Wspólne parametry sieci:
+```
+input_size: 9
+output_size: 1
+hidden_size: 50
+training_epochs: 300
+```
+
+Cztery testowane sieci miały następujące konfiguracje danych treningowych:
+
+Sieć 1:  
+```
+learn: random_bot
+```
+## Proces testowania
+
+Nauczony agent rozgrywał **określoną ilość gier z wybranymi botami**, w których **liczone były punkty**. Wynik ostateczny agenta to **procent maksymalnej liczby punktów** które mógł teoretycznie zdobyć wygrywając wszystkie gry. Każda z wytrenowanych sieci została przetestowane na różnych konfiguracjach przeciwników.
+
+## Otrzymane wyniki
