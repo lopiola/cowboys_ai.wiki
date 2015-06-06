@@ -105,6 +105,24 @@ learn: random_bot
 learn_samples_count: 17900 
 ```
 
+Sieć 2:  
+```
+learn: avg_best_bot
+learn_samples_count:  
+```
+
+Sieć 3:  
+```
+learn: thinking_bot
+learn_samples_count:  
+```
+
+Sieć 4:  
+```
+learn: mixed (rnd + avg_best + thinking)
+learn_samples_count:  
+```
+
 ## Proces testowania
 
 Nauczony agent rozgrywał **określoną ilość gier z wybranymi botami**, w których **liczone były punkty**. Wynik ostateczny agenta to **procent maksymalnej liczby punktów** które mógł teoretycznie zdobyć wygrywając wszystkie gry. Każda z wytrenowanych sieci została przetestowane na różnych konfiguracjach przeciwników.
