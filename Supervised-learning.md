@@ -33,12 +33,12 @@ Dla użytku sieci neuronowej wartości na jej wejściu muszą być typu float. W
 
 wartość | mapowanie
 --------|----------
-True    | 0.0
-False   | 1.0
-DODGE   | 0.0
-LOAD    | 1.0
-SHOOT0  | 2.0
-SHOOT1  | 3.0
-SHOOT2  | 4.0
+True    | 0
+False   | 1
+DODGE   | 0
+LOAD    | 1
+SHOOT0  | 2
+SHOOT1  | 3
+SHOOT2  | 4
 
 ### Funkcja nagrody
