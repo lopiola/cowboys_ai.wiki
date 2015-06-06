@@ -104,7 +104,7 @@ Cztery testowane sieci miały następujące konfiguracje danych treningowych:
 Sieć 1:  
 ```
 learn: random_bot
-learn_samples_count: 17900 
+learn_samples_count: 14830 
 ```
 
 Sieć 2:  
