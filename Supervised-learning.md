@@ -92,7 +92,6 @@ Jako że proces uczenia sieci jest długotrwały, przetestowana została ogranic
 
 Wspólne parametry sieci:
 ```
-training_games_count: 5000
 input_size: 9
 output_size: 1
 hidden_size: 5
@@ -104,25 +103,29 @@ Cztery testowane sieci miały następujące konfiguracje danych treningowych:
 Sieć 1:  
 ```
 learn: random_bot vs random_bot
+training_games_count: 5000
 learn_samples_count: 14830 
 ```
 
 Sieć 2:  
 ```
 learn: avg_best_bot vs good_rnd_bot
+training_games_count: 5000
 learn_samples_count:  12479
 ```
 
 Sieć 3:  
 ```
 learn: thinking_bot
-learn_samples_count:  127501
+training_games_count: 1000
+learn_samples_count:  25501
 ```
 
 Sieć 4:  
 ```
 learn: mixed (rnd + avg_best + thinking)
-learn_samples_count: 154810
+training_games_count: 11000
+learn_samples_count: 
 ```
 
 ## Schemat działania gracza
