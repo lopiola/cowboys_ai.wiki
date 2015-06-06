@@ -125,7 +125,7 @@ Sieć 4:
 ```
 learn: mixed (rnd + avg_best + thinking)
 training_games_count: 11000
-learn_samples_count: 
+learn_samples_count: 52810
 ```
 
 ## Schemat działania gracza
