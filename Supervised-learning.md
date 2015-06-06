@@ -70,16 +70,16 @@ Załóżmy, że mamy następującą sytuację:
 - Gracz 0 wykonuje akcję SHOOT1
 - Pozostali gracze wykonują akcję DODGE
 
-Zapis stanu:  
+**Zapis stanu:**  
 0, 0 (wszyscy przeciwnicy żyją), 1, 0, 0 (liczba pocisków), 0, 0, 0 (nikt się nie bronił)
 
-Zapis strategii:
+**Zapis strategii:**
 3 (SHOOT1)
 
-Funkcja nagrody:  
+**Funkcja nagrody:**  
 0 (zastrzelenie unikającego gracza)
 
-Ostateczny zapis:
+**Ostateczny zapis:**  
 0, 0, 1, 0, 0, 0, 0, 0, 3, 0
 
 Plik z wygenerowanymi danymi treningowymi zawiera pewną (zależną od liczby przeprowadzonych gier i ich przebiegu) liczbę linijek  tej właśnie postaci.
