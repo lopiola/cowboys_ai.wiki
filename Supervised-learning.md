@@ -90,9 +90,10 @@ Jako że proces uczenia sieci jest długotrwały, przetestowana została ogranic
 
 Wspólne parametry sieci:
 ```
+training_games_count: 5000
 input_size: 9
 output_size: 1
-hidden_size: 50
+hidden_size: 5
 training_epochs: 300
 ```
 
@@ -101,7 +102,9 @@ Cztery testowane sieci miały następujące konfiguracje danych treningowych:
 Sieć 1:  
 ```
 learn: random_bot
+learn_samples_count: 17900 
 ```
+
 ## Proces testowania
 
 Nauczony agent rozgrywał **określoną ilość gier z wybranymi botami**, w których **liczone były punkty**. Wynik ostateczny agenta to **procent maksymalnej liczby punktów** które mógł teoretycznie zdobyć wygrywając wszystkie gry. Każda z wytrenowanych sieci została przetestowane na różnych konfiguracjach przeciwników.
