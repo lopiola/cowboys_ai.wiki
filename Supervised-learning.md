@@ -103,26 +103,26 @@ Cztery testowane sieci miały następujące konfiguracje danych treningowych:
 
 Sieć 1:  
 ```
-learn: random_bot
+learn: random_bot vs random_bot
 learn_samples_count: 14830 
 ```
 
 Sieć 2:  
 ```
-learn: avg_best_bot
-learn_samples_count:  
+learn: avg_best_bot vs good_rnd_bot
+learn_samples_count:  12479
 ```
 
 Sieć 3:  
 ```
 learn: thinking_bot
-learn_samples_count:  
+learn_samples_count:  127501
 ```
 
 Sieć 4:  
 ```
 learn: mixed (rnd + avg_best + thinking)
-learn_samples_count:  
+learn_samples_count: 154810
 ```
 
 ## Schemat działania gracza
