@@ -137,3 +137,11 @@ Gracz wykorzystujący sieć do podejmowania decyzji otrzymuje dane na temat aktu
 Nauczony agent rozgrywał **określoną ilość gier z wybranymi botami**, w których **liczone były punkty**. Wynik ostateczny agenta to **procent maksymalnej liczby punktów** które mógł teoretycznie zdobyć wygrywając wszystkie gry. Każda z wytrenowanych sieci została przetestowane na różnych konfiguracjach przeciwników.
 
 ## Otrzymane wyniki
+
+![](https://github.com/lopiola/cowboys_ai/blob/master/src/wiki/superv_learning/rnd.png)
+
+![](https://github.com/lopiola/cowboys_ai/blob/master/src/wiki/superv_learning/best_avg.png)
+
+![](https://github.com/lopiola/cowboys_ai/blob/master/src/wiki/superv_learning/thinking.png)
+
+![](https://github.com/lopiola/cowboys_ai/blob/master/src/wiki/superv_learning/mixed.png)
