@@ -86,6 +86,8 @@ Plik z wygenerowanymi danymi treningowymi zawiera pewną (zależną od liczby pr
 
 ## Uczenie sieci
 
+Wejściem sieci było połączenie stanu gry i strategii, wyjściem funkcja oceniająca. 
+
 Jako że proces uczenia sieci jest długotrwały, przetestowana została ograniczona liczba konfiguracji sieci.
 
 Wspólne parametry sieci:
@@ -122,6 +124,10 @@ Sieć 4:
 learn: mixed (rnd + avg_best + thinking)
 learn_samples_count:  
 ```
+
+## Schemat działania gracza
+
+Gracz wykorzystujący sieć do podejmowania decyzji otrzymuje dane na temat aktualnego stanu gry. Następnie dla każdej strategii s sprawdza jaką funkcję oceny otrzymuje na wyjściu sieci, jeżeli na wejściu poda aktualny stan i strategię s. Mając te dane, wybiera strategię o najwyższej funkcji nagrody, lub jeżeli jest kilka takich strategii, losuje jedną z nich.
 
 ## Proces testowania
 
