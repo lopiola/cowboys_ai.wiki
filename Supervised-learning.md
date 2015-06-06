@@ -42,3 +42,47 @@ SHOOT1  | 3
 SHOOT2  | 4
 
 ### Funkcja nagrody
+
+Funkcja nagrody za daną strategię jest analogiczna jak w uczeniu ze wzmocnieniem.
+
+`REWARD_KILL = 5`  
+`REWARD_LOAD = 3`  
+`REWARD_DODGE_SUCCESSFUL = 2`  
+`REWARD_NEGATE_SHOTS = 1`  
+`REWARD_DODGE_UNSUCCESSFUL = 0`  
+`REWARD_SHOOT_DODGER = 0`  
+`REWARD_SHOOT_A_CORPSE = -1`  
+`REWARD_DIE = -3` (sumowana z nagrodą za konkretny ruch)  
+`REWARD_SUICIDE = -3`
+
+### Proces generowania danych
+
+W celu wygenrowania danych treningowych wybierani byli gracze, których rozgrywka będzie źródłem danych treningowych. Następnie była rozgrywana określona liczba partii między nimi i zapisywane dane, które zostały opisane powyżej. Rozgrywka była przerywana zgodnie z zasadami lub gdy ginął gracz 0, który jest, jak wcześniej wspominialiśmy, źródłem informacji o strategiach.
+
+### Zapisywane dane
+
+Załóżmy, że mamy następującą sytuację:
+
+- Żyją wszyscy gracze.
+- Gracz 0 ma 1 pocisk.
+- Pozostali gracze mają po 0 pocisków.
+- W poprzedniej turze nikt się nie bronił.
+- Gracz 0 wykonuje akcję SHOOT1
+- Pozostali gracze wykonują akcję DODGE
+
+Zapis stanu:  
+0, 0 (wszyscy przeciwnicy żyją), 1, 0, 0 (liczba pocisków), 0, 0, 0 (nikt się nie bronił)
+
+Zapis strategii:
+3 (SHOOT1)
+
+Funkcja nagrody:  
+0 (zastrzelenie unikającego gracza)
+
+Ostateczny zapis:
+0, 0, 1, 0, 0, 0, 0, 0, 3, 0
+
+Plik z wygenerowanymi danymi treningowymi zawiera pewną (zależną od liczby przeprowadzonych gier i ich przebiegu) liczbę linijek  tej właśnie postaci.
+
+## Uczenie sieci
+
