@@ -73,7 +73,7 @@ Załóżmy, że mamy następującą sytuację:
 **Zapis stanu:**  
 0, 0 (wszyscy przeciwnicy żyją), 1, 0, 0 (liczba pocisków), 0, 0, 0 (nikt się nie bronił)
 
-**Zapis strategii:**
+**Zapis strategii:**  
 3 (SHOOT1)
 
 **Funkcja nagrody:**  
