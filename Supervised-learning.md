@@ -94,8 +94,8 @@ Wspólne parametry sieci:
 ```
 input_size: 9
 output_size: 1
-hidden_size: 5
-training_epochs: 300
+hidden_size: 15
+training_epochs: 200
 ```
 
 Cztery testowane sieci miały następujące konfiguracje danych treningowych:
